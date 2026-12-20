@@ -9,7 +9,8 @@
       "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797767662596-Rainlit-Reflections-and-Crimson-Words.png",
       "featured": true,
       "status": "published",
-      "updatedAt": "2026-12-20T11:54:25.697Z"
+      "updatedAt": "2026-12-20T11:54:25.697Z",
+      "publishedAt": "2026-12-20T11:54:25.697Z"
     },
     {
       "id": "6688b483-60bb-40b1-8ee6-ea431c343bd5",
@@ -20,7 +21,8 @@
       "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797766374933-----------_-Himalayan-Moonlit-Dreams.png",
       "featured": true,
       "status": "published",
-      "updatedAt": "2026-12-20T11:32:58.542Z"
+      "updatedAt": "2026-12-20T11:32:58.542Z",
+      "publishedAt": "2026-12-20T11:32:58.542Z"
     },
     {
       "id": "eeca0cc7-b9fc-41cf-8501-6bc9363d5f89",
@@ -31,7 +33,8 @@
       "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797748068766-Moonlit-Silence-at-the-Writing-Desk.png",
       "featured": true,
       "status": "published",
-      "updatedAt": "2026-12-20T06:27:52.134Z"
+      "updatedAt": "2026-12-20T06:27:52.134Z",
+      "publishedAt": "2026-12-20T06:27:52.134Z"
     },
     {
       "id": "76fff813-d3e4-4090-a383-67fa4038ba36",
@@ -42,7 +45,8 @@
       "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797747540906-Sunset-Letters-by-the-Sea.png",
       "featured": false,
       "status": "published",
-      "updatedAt": "2026-12-20T06:19:04.184Z"
+      "updatedAt": "2026-12-20T06:19:04.184Z",
+      "publishedAt": "2026-12-20T06:19:04.184Z"
     },
     {
       "id": "d313ed97-8f92-46fb-9165-247316279024",
