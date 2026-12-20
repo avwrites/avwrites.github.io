@@ -1,6 +1,17 @@
 {
   "writings": [
     {
+      "id": "eeca0cc7-b9fc-41cf-8501-6bc9363d5f89",
+      "title": "चिरकाल की चुप्पी",
+      "category": "poetry",
+      "excerpt": "घुप्प अंधेरा, जलती हुई सिगरेट और पिघलता इंतज़ार। मेरी जाँ, मैं असमंजस में हूँ...",
+      "body": "<p>चिरकाल की चुप्पी</p><p>घुप्प अंधेरा</p><p>और ये जलती हुई सिगरेट</p><p>पिघलता इंतज़ार</p><p>ठहरता पहर</p><p>उभरता सुरूर</p><p>मेरी जाँ!</p><p>मैं असमंजस में हूँ</p><p>तुम्हें रूखे होंठों से चूमने की चाह</p><p>और भीनी मुस्कान के साथ</p><p>दूर हो जाने की चाह के बीच</p><p>चुनाव कर पाना</p><p>थोड़ा मुश्किल है।</p><p>पर तुम जानती हो मैं क्या चुनूँगा।</p><p>~ अभिषेक वर्मा</p>",
+      "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797748068766-Moonlit-Silence-at-the-Writing-Desk.png",
+      "featured": true,
+      "status": "published",
+      "updatedAt": "2026-12-20T06:27:52.134Z"
+    },
+    {
       "id": "76fff813-d3e4-4090-a383-67fa4038ba36",
       "title": "एक दिन",
       "category": "poetry",
@@ -9,8 +20,7 @@
       "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797747540906-Sunset-Letters-by-the-Sea.png",
       "featured": false,
       "status": "published",
-      "updatedAt": "2026-12-20T06:19:04.184Z",
-      "publishedAt": "2026-12-20T06:19:04.184Z"
+      "updatedAt": "2026-12-20T06:19:04.184Z"
     },
     {
       "id": "d313ed97-8f92-46fb-9165-247316279024",
