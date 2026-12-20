@@ -14,6 +14,7 @@ SITEMAP_FILE = ROOT / "sitemap.xml"
 
 BASE_URL = "https://avwrites.github.io"
 AUTHOR = "Abhishek Verma"
+GA_MEASUREMENT_ID = "G-CZJSQ6Z877"
 
 ALLOWED_TAGS = {
     "p", "br", "h2", "blockquote",
@@ -163,6 +164,15 @@ def make_page(item, previous_item=None, next_item=None):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{GA_MEASUREMENT_ID}');
+  </script>
 
   <title>{html.escape(title)} | {AUTHOR}</title>
 
