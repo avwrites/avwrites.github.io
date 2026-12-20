@@ -9,7 +9,8 @@
       "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797748068766-Moonlit-Silence-at-the-Writing-Desk.png",
       "featured": true,
       "status": "published",
-      "updatedAt": "2026-12-20T06:27:52.134Z"
+      "updatedAt": "2026-12-20T06:27:52.134Z",
+      "publishedAt": "2026-12-20T06:27:52.134Z"
     },
     {
       "id": "76fff813-d3e4-4090-a383-67fa4038ba36",
@@ -20,7 +21,8 @@
       "coverImage": "https://raw.githubusercontent.com/avwrites/avwrites.github.io/main/images/1797747540906-Sunset-Letters-by-the-Sea.png",
       "featured": false,
       "status": "published",
-      "updatedAt": "2026-12-20T06:19:04.184Z"
+      "updatedAt": "2026-12-20T06:19:04.184Z",
+      "publishedAt": "2026-12-20T06:19:04.184Z"
     },
     {
       "id": "d313ed97-8f92-46fb-9165-247316279024",
